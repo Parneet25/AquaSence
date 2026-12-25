@@ -3,6 +3,7 @@
 > **Tagline:** "Dive In. Stay Safe."
 
 AquaSence is an intelligent swimming safety platform that pairs a waterproof biometric wearable band/ring and deployable inflatable flotation pack with real-time web telemetry and emergency notification escalation.
+Link for the website : https://parneet25.github.io/AquaSence/
 
 ---
 
